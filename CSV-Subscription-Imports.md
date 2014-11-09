@@ -10,7 +10,7 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
 ## Importing New Subscriptions
 
-### Suggested CSV Column Headers — for New Subscriptions
+### Suggested CSV Column Headers
 
 - `post_id` A WordPress post ID. This field is required. It establishes which post the subscription is for. Every subscription must be associated with a WordPress post.
 
@@ -20,7 +20,7 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
   _If you omit this (or set it explicitly to `unconfirmed`) and you also check the box during import to "Process Confirmation Emails"; then an email confirmation will be sent for each subscription that is marked with an `unconfirmed` status._
 
-### All Possible CSV Column Headers — for New Subscriptions
+### All Possible CSV Column Headers
 
 - `user_id` An association between a comment subscription and a WordPress user ID; if applicable. If you omit this column it will default to a value of `0` automatically; i.e. no association with a WP user.
 
@@ -46,7 +46,7 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
 ## Mass Updating Existing Subscriptions
 
-### Suggested CSV Column Headers — for Subscription Updates
+### Suggested CSV Column Headers
 
 - `ID` This indicates that you want to update an existing subscription with this particular ID. If you are updating existing subscriptions this will be a required column.
 
@@ -54,7 +54,7 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
  _When updating existing subscriptions, any column that is simply not given by your CSV file will be left unchanged; i.e. as it exists already for each subscription in your database._
 
-### All Possible CSV Column Headers — for Subscription Updates
+### All Possible CSV Column Headers
 
 - `ID` Subscription database ID used to update an existing subscription instead of creating a new one.
 
