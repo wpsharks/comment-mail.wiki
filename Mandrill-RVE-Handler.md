@@ -24,9 +24,11 @@ I suggest using a sub-domain that is specifically for Mandrill; e.g. `mandrill.m
 
 ## 3. Creating MX Records
 
-MX records are for email routing. You will need to click the button that reads, "DNS Settings" and update your DNS records for the domain that you added to your Mandrill account. Again, it is best to use a sub-domain that is specifically for Mandrill, so as to avoid any interruptions with your existing domain. In the end, this domain is only used for `Reply-To` headers anyway, so it really doesn't need to look pretty; it just needs to work :-)
+MX records are for email routing. You will need to click the button that reads, "DNS Settings" and update your DNS records for the domain that you added to your Mandrill account. Mandrill provides you with the MX records that are needed. You just need to create those records for the domain that you decided to use with Mandrill.
 
-_If you're not sure how to change MX records given your current registrar or hosting provider, you might take a quick peek at the list that has been compiled by Google. See: https://support.google.com/a/topic/1611273 Obviously, the instructions provided by Google are for Google MX records, but if you're totally lost, finding your current registrar or hosting provider in this list and going by example should really help. Instead of using Google MX records, just follow the instructions and use the MX records provided by Mandrill instead._
+_Again, it is best to use a sub-domain that is specifically for Mandrill, so as to avoid any interruptions with your existing domain. In the end, this domain is only used for `Reply-To` headers anyway, so it really doesn't need to look pretty; it just needs to work :-)_
+
+_If you're not sure how to change MX records given your current registrar or hosting provider, you might take a quick peek at the list that has been compiled by Google. See: https://support.google.com/a/topic/1611273 Obviously, the instructions provided by Google are for Google MX records, but if you're totally lost, finding your current registrar or hosting provider in this list and going by example should help. Instead of using Google MX records, just follow the instructions and then use the MX records provided by Mandrill instead. The screenshot above shows where to find the MX records that are provided by Mandrill._
 
 [![2014-11-18_05-49-28](https://cloud.githubusercontent.com/assets/1563559/5089253/b0be5b04-6ee6-11e4-9321-b78879b73cb5.png)](https://support.google.com/a/topic/1611273)
 
@@ -40,7 +42,7 @@ Before you can create the necessary Route, you will need to locate your **Mandri
 
 [![2014-11-18_06-15-10](https://cloud.githubusercontent.com/assets/1563559/5089828/4cf56bc2-6eea-11e4-91bb-baa472f6869d.png)](https://cloud.githubusercontent.com/assets/1563559/5089828/4cf56bc2-6eea-11e4-91bb-baa472f6869d.png)
 
-Now come up with a mailbox name that you prefer. I'll use something very short in this example: `rve`. Note: it's **IMPORTANT** that you create the route with a wildcard `*` character on the end. For instance, if the mailbox name that I choose is `rve`, my Route should be created with `rve*`. _This allows for `rev+[details]@` to be added by Comment Mail, so that replies via email will work properly even with `+` plus addressing, which is something that Comment Mail uses extensively._
+Now come up with a mailbox name that you prefer. I'll use something very short in this example: `rve`. Note: it's **IMPORTANT** that you create the route with a wildcard `*` character on the end. For instance, if the mailbox name that I choose is `rve`, my Route should be created with `rve*`. _This allows for `rve+[details]@` to be added by Comment Mail, so that replies via email will work properly even with `+` plus addressing, which is something that Comment Mail uses extensively._
 
 [![2014-11-18_06-18-02](https://cloud.githubusercontent.com/assets/1563559/5089909/bebb8a8e-6eea-11e4-92e8-3b8c5c850b51.png)](https://cloud.githubusercontent.com/assets/1563559/5089909/bebb8a8e-6eea-11e4-92e8-3b8c5c850b51.png)
 
@@ -52,7 +54,7 @@ Map this route to your Mandrill Webhook URL, provided by Comment Mail.
 
 Tell Comment Mail what address that you chose, and then save your Comment Mail options.
 
-[![2014-11-18_06-35-48](https://cloud.githubusercontent.com/assets/1563559/5090245/40bff4fa-6eed-11e4-80b4-317e93fe456d.png)](https://cloud.githubusercontent.com/assets/1563559/5090245/40bff4fa-6eed-11e4-80b4-317e93fe456d.png)
+[![2014-11-18_06-35-48](https://cloud.githubusercontent.com/assets/1563559/5092751/0b5fd364-6efe-11e4-830d-5525a209d467.png)](https://cloud.githubusercontent.com/assets/1563559/5092751/0b5fd364-6efe-11e4-830d-5525a209d467.png)
 
 #### Replies via Email are Now Enabled ~ Congrats!
 
