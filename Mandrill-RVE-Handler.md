@@ -8,21 +8,21 @@ When someone replies to an email notification sent by Comment Mail, the email fi
 
 This feature is intended for intermediate to advanced site owners. It's not a walk-in-the-park, but if you follow these instructions it's not difficult either. Your visitors will thank you for the time you spend here :-) Particularly those who use mobile devices, where replying via email is so much easier in many cases.
 
-## 1. Get Yourself a Mandrill Account ~ It's Free!
+## 1. Get a Mandrill Account ~ Free!
 
 Mandrill does many things. Inbound Mailbox Routes are but one feature they offer. This feature happens to be free, so all you need at the moment, is just to create a free Mandrill account, skip straight to your Inbound Mailbox Routes and don't worry about the rest for now. You can signup for a free account here: https://mandrill.com/signup/
 
-## 2. Choosing a Domain Name to use w/ Mandrill (Click to Enlarge)
+## 2. Choose a Domain to use w/ Mandrill
 
 I suggest using a sub-domain that is specifically for Mandrill; e.g. `mandrill.mysite.com`. This sub-domain needs to exist, so please create it now. You will need to setup MX records in the next step also. So, decide on the domain name that you will use, and add it to your Mandrill account. In this example, I'll choose `mandrill.websharks-inc.com`.
 
-### Here are a Couple Screenshots (Click to Enlarge)
+### Couple Screenshots (Click to Enlarge)
 
 [![2014-11-18_05-28-12](https://cloud.githubusercontent.com/assets/1563559/5088931/ccb7aeda-6ee3-11e4-934c-842b203fc9c3.png)](https://cloud.githubusercontent.com/assets/1563559/5088931/ccb7aeda-6ee3-11e4-934c-842b203fc9c3.png)
 
 [![2014-11-18_05-32-56](https://cloud.githubusercontent.com/assets/1563559/5088993/64352c92-6ee4-11e4-8190-15d38b0b7bbd.png)](https://cloud.githubusercontent.com/assets/1563559/5088993/64352c92-6ee4-11e4-8190-15d38b0b7bbd.png)
 
-## 3. Creating MX Records Provided by Mandrill
+## 3. Creating MX Records
 
 MX records are for email routing. You will need to click the button that reads, "DNS Settings" and update your DNS records for the domain that you added to your Mandrill account. Again, it is best to use a sub-domain that is specifically for Mandrill, so as to avoid any interruptions with your existing domain. In the end, this domain is only used for `Reply-To` headers anyway, so it really doesn't need to look pretty; it just needs to work :-)
 
@@ -48,7 +48,7 @@ Map this route to your Mandrill Webhook URL, provided by Comment Mail.
 
 [![2014-11-18_06-17-35](https://cloud.githubusercontent.com/assets/1563559/5089903/b1405ae2-6eea-11e4-995b-c2aa5e12bee0.png)](https://cloud.githubusercontent.com/assets/1563559/5089903/b1405ae2-6eea-11e4-995b-c2aa5e12bee0.png)
 
-## 5. Give your Route (i.e. `Reply-To` address) to Comment Mail
+## 5. Give your Route to Comment Mail
 
 Tell Comment Mail what address that you chose, and then save your Comment Mail options.
 
@@ -58,7 +58,7 @@ Tell Comment Mail what address that you chose, and then save your Comment Mail o
 
 ---
 
-## When an RVE (Replies via Email) Handler is Enabled
+## When an RVE Handler is Enabled
 
 - Comment Mail™ will allow replies to comments via email using a special `Reply-To` address that you will need to set up by following the instructions provided in this article. Any other Reply-To address configured elsewhere in Comment Mail will be overridden by the address you configure for an RVE Handler. There are no special exceptions to this. An RVE Handler takes precedence over any other `Reply-To` you configure.
 
