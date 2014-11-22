@@ -36,9 +36,17 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
 - `email` Subscriber's email address. This is a required column of course.
 
-- `insertion_ip` The IP address the subscriber was using at the time of the subscription. If you omit this column Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
+- `insertion_ip` The IP address the subscriber was using at the time of the subscription. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
 
-- `last_ip` The subscriber's last known IP address. If you omit this column Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
+- `insertion_region` A two-character geographic location code, which follows the ISO-3166-2 standard. Note that ISO-3166-2 region codes actually consist of 4 characters, but that includes the country code also. Comment Mail™ stores the country code in separate DB column, so this field (while it does follow the ISO-3166-2 standard) should simply contain the region code itself, minus the country code. See: <http://en.wikipedia.org/wiki/ISO_3166-2> for further details. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
+- `insertion_country` A two-character country code which identifies a geographic location. This column follows the ISO-3166-1 and ISO-3166-2 standards; i.e. a two character country code is all that's needed here. See: <http://en.wikipedia.org/wiki/ISO_3166-1> for further details. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
+- `last_ip` The subscriber's last known IP address. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
+
+- `last_region` The subscriber's last known geographic region, based on the last known IP address. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
+- `last_country` The subscriber's last known country code, based on the last known IP address. If you omit this column, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
 
 - `status` One of the following: `unconfirmed`, `subscribed`, `suspended`, or `trashed`. If you omit this column it will default to `unconfirmed`. To auto-confirm an imported subscriber set this to `subscribed`.
 
@@ -78,7 +86,15 @@ _In this example we create two subscriptions. One for `john@example.com` and ano
 
 - `insertion_ip` The IP address the subscriber was using at the time of the subscription. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
 
+- `insertion_region` A two-character geographic location code, which follows the ISO-3166-2 standard. Note that ISO-3166-2 region codes actually consist of 4 characters, but that includes the country code also. Comment Mail™ stores the country code in separate DB column, so this field (while it does follow the ISO-3166-2 standard) should simply contain the region code itself, minus the country code. See: <http://en.wikipedia.org/wiki/ISO_3166-2> for further details. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
+- `insertion_country` A two-character country code which identifies a geographic location. This column follows the ISO-3166-1 and ISO-3166-2 standards; i.e. a two character country code is all that's needed here. See: <http://en.wikipedia.org/wiki/ISO_3166-1> for further details. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
 - `last_ip` The subscriber's last known IP address. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address.
+
+- `last_region` The subscriber's last known geographic region, based on the last known IP address. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
+
+- `last_country` The subscriber's last known country code, based on the last known IP address. If this is empty for any subscription, Comment Mail™ will fill it automatically the first chance it gets to acquire the subscriber's IP address, and thus determine its geographic location.
 
 - `status` One of the following: `unconfirmed`, `subscribed`, `suspended`, or `trashed`. To auto-confirm a subscriber set this to `subscribed`.
 
