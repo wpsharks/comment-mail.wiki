@@ -79,7 +79,7 @@ Here are a couple of screenshots to show you an example Twitter App.
 
 [![2014-11-23_23-21-46](https://cloud.githubusercontent.com/assets/1563559/5162166/8ba10698-7367-11e4-8758-a337184e5696.png)](https://cloud.githubusercontent.com/assets/1563559/5162166/8ba10698-7367-11e4-8758-a337184e5696.png)
 
-[back to services list](#services)
+[\[back to services list\]](#services)
 
 ---
 
@@ -109,7 +109,7 @@ Here are a couple of screenshots to show you an example Twitter App.
 
 [![2014-11-23_23-47-39](https://cloud.githubusercontent.com/assets/1563559/5162384/2779e802-736b-11e4-9cc1-930c7f28d62d.png)](https://cloud.githubusercontent.com/assets/1563559/5162384/2779e802-736b-11e4-9cc1-930c7f28d62d.png)
 
-[back to services list](#services)
+[\[back to services list\]](#services)
 
 ---
 
@@ -147,42 +147,36 @@ You will be asked for a Callback URL, which you can obtain from your Comment Mai
 
 [![2014-11-24_00-07-51](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)
 
-[back to services list](#services)
+[\[back to services list\]](#services)
 
 ---
 
 <a name="linkedin"></a>
 ## LinkedIn SSO Integration
 
-**Step 1.** Visit the Google Developer Console:  
-  https://console.developers.google.com Sign-in or create a new account.
+**Step 1.** Visit the LinkedIn Developer Network:  
+  https://developer.linkedin.com/ Sign-in or create a new account.
 
-**Step 2.** Once you're logged-in, click the "Create Project" button.
+**Step 2.** Once you're logged-in, click the "Add New Application" link from [this page](https://www.linkedin.com/secure/developer).
 
-[![2014-11-23_23-52-22](https://cloud.githubusercontent.com/assets/1563559/5162455/ce96ebc6-736b-11e4-9e3c-8651308fd45a.png)](https://cloud.githubusercontent.com/assets/1563559/5162455/ce96ebc6-736b-11e4-9e3c-8651308fd45a.png)
+[![2014-11-24_00-21-43](https://cloud.githubusercontent.com/assets/1563559/5162772/e840410e-736f-11e4-9844-eafdb0309442.png)](https://cloud.githubusercontent.com/assets/1563559/5162772/e840410e-736f-11e4-9844-eafdb0309442.png)
 
-**Step 3.** Google just asks for some basics. You can enter whatever you like. When you're done, click the "Create" button and wait for your new Web App to show up in the list on this page, or for the Project Dashboard page to open automatically.
+**Step 3.** LinkedIn asks for a whole bunch of information when you create a new App. Not all of these fields are required; and in fact, many of them are unnecessary for what we want to do with LinkedIn here.
 
-[![2014-11-23_23-53-51](https://cloud.githubusercontent.com/assets/1563559/5162471/00a1f322-736c-11e4-8ab2-e03c96fde73f.png)](https://cloud.githubusercontent.com/assets/1563559/5162471/00a1f322-736c-11e4-8ab2-e03c96fde73f.png)
+In this step, LinkedIn will ask for your oAuth 2.0 Callback URL, so it's a good idea to get this ready. You can find this in your Comment Mail™ options from the WP Dashboard. Here is a screenshot to help you out.
 
-**Step 4.** Once the App (Project) has been created, find the "APIs & Auth" section in the Project Dashboard. Click to edit your "Consent Screen". This is what people will see when your site requests access to their account for the purpose of signing them in automatically. You can tune this in however you like. For now, just enter some of the basics to get a Consent Screen created, so that you can move on to the next step.
+[![2014-11-24_00-31-33](https://cloud.githubusercontent.com/assets/1563559/5162882/7eee10ee-7371-11e4-86d6-79e446f69674.png)](https://cloud.githubusercontent.com/assets/1563559/5162882/7eee10ee-7371-11e4-86d6-79e446f69674.png)
 
-[![2014-11-23_23-57-00](https://cloud.githubusercontent.com/assets/1563559/5162501/77ac6bdc-736c-11e4-9103-973582a070bf.png)](https://cloud.githubusercontent.com/assets/1563559/5162501/77ac6bdc-736c-11e4-9103-973582a070bf.png)
+Here is a screenshot of the New App form that has been filled-in already. This should give you some idea of what is necessary and what is not. It's important to check the `r_basicprofile` and `r_emailaddress` boxes. These are the permissions that Comment Mail™ needs to log a user in automatically.
 
-**Step 5.** Now we need to create a new Client ID. Find the "APIs & Auth" section in the Project Dashboard. Click to edit "Credentials", and then choose "Create Client ID".
+[![2014-11-24_00-32-04](https://cloud.githubusercontent.com/assets/1563559/5162883/7f1e27b6-7371-11e4-87d7-9d325140606c.png)](https://cloud.githubusercontent.com/assets/1563559/5162883/7f1e27b6-7371-11e4-87d7-9d325140606c.png)
 
-You will be asked for a Callback URL, which you can obtain from your Comment Mail™ installation via the WP Dashboard. I'm attaching some screenshots to help you with this part.
+**Step 4.** Once the App has been created, you will be presented with the following screen. The last step is to take your oAuth Key/Secret for the LinkedIn App you just created, and give those details to your installation of Comment Mail™. Here are a couple of screenshots to help you with this part.
 
-[![2014-11-24_00-00-15](https://cloud.githubusercontent.com/assets/1563559/5162532/e64bc380-736c-11e4-8775-e195371eb160.png)](https://cloud.githubusercontent.com/assets/1563559/5162532/e64bc380-736c-11e4-8775-e195371eb160.png)
+_Note: You may find it tempting to copy/paste the wrong Token/Secret from this page. Please be careful about which set of credentials you use. LinkedIn provides both oAuth 1.0a and 2.0 credentials. The set on the bottom is for oAuth version 1.0a. What you need are the v2.0 credentials on top._
 
-[![2014-11-24_00-03-21](https://cloud.githubusercontent.com/assets/1563559/5162585/98923dda-736d-11e4-8c2d-a7820c73b040.png)](https://cloud.githubusercontent.com/assets/1563559/5162585/98923dda-736d-11e4-8c2d-a7820c73b040.png)
+[![2014-11-24_00-35-18](https://cloud.githubusercontent.com/assets/1563559/5163088/8e7eac88-7373-11e4-83ab-c34a65312d61.png)](https://cloud.githubusercontent.com/assets/1563559/5163088/8e7eac88-7373-11e4-83ab-c34a65312d61.png)
 
-[![2014-11-24_00-04-04](https://cloud.githubusercontent.com/assets/1563559/5162574/6ec1ea96-736d-11e4-99b4-c4aa5e3106d5.png)](https://cloud.githubusercontent.com/assets/1563559/5162574/6ec1ea96-736d-11e4-99b4-c4aa5e3106d5.png)
+[![2014-11-24_00-46-00](https://cloud.githubusercontent.com/assets/1563559/5163056/4e3ebcda-7373-11e4-8b95-537d09b13725.png)](https://cloud.githubusercontent.com/assets/1563559/5163056/4e3ebcda-7373-11e4-8b95-537d09b13725.png)
 
-**Step 6.** The last step is to obtain your oAuth Key/Secret for the Google App (Project), and give those details to your installation of Comment Mail™. Here are a couple of screenshots to help you with this part.
-
-[![2014-11-24_00-06-33](https://cloud.githubusercontent.com/assets/1563559/5162614/fa6cff4a-736d-11e4-811a-86540d65cc7e.png)](https://cloud.githubusercontent.com/assets/1563559/5162614/fa6cff4a-736d-11e4-811a-86540d65cc7e.png)
-
-[![2014-11-24_00-07-51](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)
-
-[back to services list](#services)
+[\[back to services list\]](#services)
