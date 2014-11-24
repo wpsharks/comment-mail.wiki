@@ -43,13 +43,15 @@ All of these major services provide an oAuth API whichs is a common thread that 
 
 Let's get started by integrating with Twitter!
 
+---
+
 <a name="twitter"></a>
 ## Twitter SSO Integration
 
 **Step 1.** Visit the Twitter Application Center:  
   https://apps.twitter.com/ Sign-in or create a new account.
 
-**Step 2.** [Click here to create a new App](https://apps.twitter.com/app/new).
+**Step 2.** [Click here to create a new Web App](https://apps.twitter.com/app/new).
 
 **Step 3.** You can put whatever you like for each field, but when it asks for your Callback URL, please use the URL provided by Comment Mail™ in your Dashboard. Comment Mail™ also defines this automatically at runtime, but it's good to configure it properly on the Twitter side too.
 
@@ -68,3 +70,67 @@ Here are a couple of screenshots to show you an example Twitter App.
 [![2014-11-23_23-20-03](https://cloud.githubusercontent.com/assets/1563559/5162159/5232795a-7367-11e4-81b9-ffc892645c52.png)](https://cloud.githubusercontent.com/assets/1563559/5162159/5232795a-7367-11e4-81b9-ffc892645c52.png)
 
 [![2014-11-23_23-21-46](https://cloud.githubusercontent.com/assets/1563559/5162166/8ba10698-7367-11e4-8758-a337184e5696.png)](https://cloud.githubusercontent.com/assets/1563559/5162166/8ba10698-7367-11e4-8758-a337184e5696.png)
+
+---
+
+<a name="facebook"></a>
+## Facebook SSO Integration
+
+**Step 1.** Visit the Facebook Developer Center:  
+  https://developers.facebook.com/ Sign-in or create a new account.
+
+**Step 2.** [Click here to create a new Web App](https://developers.facebook.com/quickstarts/?platform=web).
+
+**Step 3.** Facebook simply asks for some basics initially, you can put whatever you like. Once your new Facebook App has been created, fill in your website URL, and mobile URL. Normally the same thing. Then click "Next".
+
+[![2014-11-23_23-35-51](https://cloud.githubusercontent.com/assets/1563559/5162304/1b1cc7e2-736a-11e4-86a8-c917c99ae2b0.png)](https://cloud.githubusercontent.com/assets/1563559/5162304/1b1cc7e2-736a-11e4-86a8-c917c99ae2b0.png)
+
+**Step 4.** It is tempting to click the "Login" option here, but please skip straight to the Developer Dashboard instead, as the integration between Comment Mail™ and Facebook has already been done by us. All we need is just to edit the App a bit, and obtain the Key/Secret for Comment Mail™ to use.
+
+[![2014-11-23_23-36-47](https://cloud.githubusercontent.com/assets/1563559/5162328/7b67f2a2-736a-11e4-8093-95e2a4f98e1e.png)](https://cloud.githubusercontent.com/assets/1563559/5162328/7b67f2a2-736a-11e4-8093-95e2a4f98e1e.png)
+
+**Step 5.** Add a list of approved domains. Here you should add the domain of the WordPress installation where Comment Mail™ is running; i.e. the domain name for your site.
+
+[![2014-11-23_23-37-42](https://cloud.githubusercontent.com/assets/1563559/5162353/bae0cfa8-736a-11e4-9f69-e2d5312a7e89.png)](https://cloud.githubusercontent.com/assets/1563559/5162353/bae0cfa8-736a-11e4-9f69-e2d5312a7e89.png)
+
+**Step 6.** The last step is to obtain your oAuth Key/Secret for the Facebook App, and give those details to your installation of Comment Mail™. Here are a couple of screenshots to help you with this part.
+
+[![2014-11-23_23-38-20](https://cloud.githubusercontent.com/assets/1563559/5162366/ddd74104-736a-11e4-9183-379aa6a1512e.png)](https://cloud.githubusercontent.com/assets/1563559/5162366/ddd74104-736a-11e4-9183-379aa6a1512e.png)
+
+[![2014-11-23_23-47-39](https://cloud.githubusercontent.com/assets/1563559/5162384/2779e802-736b-11e4-9cc1-930c7f28d62d.png)](https://cloud.githubusercontent.com/assets/1563559/5162384/2779e802-736b-11e4-9cc1-930c7f28d62d.png)
+
+---
+
+<a name="google"></a>
+## Google SSO Integration
+
+**Step 1.** Visit the Google Developer Console:  
+  https://console.developers.google.com Sign-in or create a new account.
+
+**Step 2.** Once you're logged-in, click the "Create Project" button.
+
+[![2014-11-23_23-52-22](https://cloud.githubusercontent.com/assets/1563559/5162455/ce96ebc6-736b-11e4-9e3c-8651308fd45a.png)](https://cloud.githubusercontent.com/assets/1563559/5162455/ce96ebc6-736b-11e4-9e3c-8651308fd45a.png)
+
+**Step 3.** Google just asks for some basics. You can enter whatever you like. When you're done, click the "Create" button and wait for your new Web App to show up in the list on this page, or for the Project Dashboard page to open automatically.
+
+[![2014-11-23_23-53-51](https://cloud.githubusercontent.com/assets/1563559/5162471/00a1f322-736c-11e4-8ab2-e03c96fde73f.png)](https://cloud.githubusercontent.com/assets/1563559/5162471/00a1f322-736c-11e4-8ab2-e03c96fde73f.png)
+
+**Step 4.** Once the App (Project) has been created, find the "APIs & Auth" section in the Project Dashboard. Click to edit your "Consent Screen". This is what people will see when your site requests access to their account for the purpose of signing them in automatically. You can tune this in however you like. For now, just enter some of the basics to get a Consent Screen created, so that you can move on to the next step.
+
+[![2014-11-23_23-57-00](https://cloud.githubusercontent.com/assets/1563559/5162501/77ac6bdc-736c-11e4-9103-973582a070bf.png)](https://cloud.githubusercontent.com/assets/1563559/5162501/77ac6bdc-736c-11e4-9103-973582a070bf.png)
+
+**Step 5.** Now we need to create a new Client ID. Find the "APIs & Auth" section in the Project Dashboard. Click to edit "Credentials", and then choose "Create Client ID".
+
+You will be asked for a Callback URL, which you can obtain from your Comment Mail™ installation via the WP Dashboard. I'm attaching some screenshots to help you with this part.
+
+[![2014-11-24_00-00-15](https://cloud.githubusercontent.com/assets/1563559/5162532/e64bc380-736c-11e4-8775-e195371eb160.png)](https://cloud.githubusercontent.com/assets/1563559/5162532/e64bc380-736c-11e4-8775-e195371eb160.png)
+
+[![2014-11-24_00-03-21](https://cloud.githubusercontent.com/assets/1563559/5162585/98923dda-736d-11e4-8c2d-a7820c73b040.png)](https://cloud.githubusercontent.com/assets/1563559/5162585/98923dda-736d-11e4-8c2d-a7820c73b040.png)
+
+[![2014-11-24_00-04-04](https://cloud.githubusercontent.com/assets/1563559/5162574/6ec1ea96-736d-11e4-99b4-c4aa5e3106d5.png)](https://cloud.githubusercontent.com/assets/1563559/5162574/6ec1ea96-736d-11e4-99b4-c4aa5e3106d5.png)
+
+**Step 5.** The last step is to obtain your oAuth Key/Secret for the Google App (Project), and give those details to your installation of Comment Mail™. Here are a couple of screenshots to help you with this part.
+
+[![2014-11-24_00-06-33](https://cloud.githubusercontent.com/assets/1563559/5162614/fa6cff4a-736d-11e4-811a-86540d65cc7e.png)](https://cloud.githubusercontent.com/assets/1563559/5162614/fa6cff4a-736d-11e4-811a-86540d65cc7e.png)
+
+[![2014-11-24_00-07-51](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)](https://cloud.githubusercontent.com/assets/1563559/5162615/fa917384-736d-11e4-9eda-5cbc0eff6467.png)
