@@ -47,7 +47,7 @@ In this article I will cover:
 
 ### First, A Quick Overview...
 
-All of these major services provide an oAuth API whichs is a common thread that Comment Mail™ works with. However, while each of the services is very much the same, they also differ from each other in subtle ways. For this reason, we suggest that you approach your integration one SSO service at a time. The next sections of this article will approach things in the same way.
+All of these major services provide an oAuth API which is a common thread that Comment Mail™ works with. However, while each of the services is very much the same, they also differ from each other in subtle ways. For this reason, we suggest that you approach your integration one SSO service at a time. The next sections of this article will approach things in the same way.
 
 Let's get started by integrating with Twitter!
 
